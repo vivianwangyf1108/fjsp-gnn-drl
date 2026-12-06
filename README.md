@@ -52,10 +52,9 @@ The time unit and exact configuration were not specified in the available summar
 
 I participated in this team project, developing an understanding of scheduling policies, search algorithms, experimental comparisons and the trade-off between solution quality and computational effort. The results represent the team's work, not an individual implementation claim.
 
-## Project status and provenance
+## Project status
 
-- Author of this portfolio summary: Yen-Fen Wang.
-- Source: original academic portfolio, *Supplementary Review Materials* (交大其他有利審查文件), pp. 9–10.
+- Project summary by: Yen-Fen Wang.
 - Figures are newly redrawn from documented methods and reported results; no new experiment was performed.
 - No original code, raw data, model weights or training logs are included. Results have not been independently reproduced.
 - Team results are presented as collaborative work. Individual task ownership is not specified in the available summary.
